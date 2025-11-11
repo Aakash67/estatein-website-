@@ -60,6 +60,28 @@ Works in all modern browsers:
 - Firefox (latest)
 - Safari (latest)
 
+## Deployment
+
+### GitHub Setup
+
+1. Create a new repository on GitHub
+2. Push your code:
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+### Vercel Deployment
+
+1. Go to [vercel.com](https://vercel.com) and sign in with your GitHub account
+2. Click "New Project"
+3. Import your GitHub repository
+4. Vercel will automatically detect it as a static site
+5. Click "Deploy" - your site will be live in seconds!
+
+The `vercel.json` configuration file is already included for optimal deployment.
+
 ## Notes
 
 - The design uses placeholder images with gradient backgrounds. Replace these with actual property images as needed.
